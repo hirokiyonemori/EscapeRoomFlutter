@@ -1,0 +1,55 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melOS/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build
+build/
+android/.gradle/
+android/app/build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Generated.xcconfig.dSYM
+ios/.symlinks/
+ios/Pods/
+ios/build/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# Xcode
+*.xcworkspace
+*.xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Android
+*.apk
+*.aar
+*.jks
+*.keystore
+local.properties
+.gradle/
+captures/
+
+# Misc
+*.log
+*.tmp
+*.swp
+*.DS_Store
+
+# Firebase/Secrets (もしあれば)
+google-services.json
+GoogleService-Info.plist

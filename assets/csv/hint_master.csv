@@ -1,0 +1,8 @@
+id,flag,hint,answer,roomId
+1,flag1,Look in the storage boxes,The key is in the first box,3
+2,flag2,Check the whiteboard for clues,The code is written on the whiteboard,1
+3,flag3,Organize by date,Sort the documents by creation date,1
+4,always,Use the coffee machine,Press the button to make coffee,4
+5,flag1,The key is hidden,Check all storage locations,3
+6,flag2,Four digits needed,Look for numbers around the room,2
+

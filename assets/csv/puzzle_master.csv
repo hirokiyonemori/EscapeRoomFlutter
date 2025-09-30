@@ -1,0 +1,6 @@
+id,name,condition,action,roomId,x,y,description
+1,FindKey,flag1,unlock_door,1,100,100,Find the key hidden in the storage room
+2,SolveCode,flag2,open_safe,2,200,200,Solve the 4-digit code puzzle
+3,MakeCoffee,always,get_reward,4,300,300,Make a perfect cup of coffee
+4,OrganizeFiles,flag3,get_document,1,400,400,Organize the scattered documents
+

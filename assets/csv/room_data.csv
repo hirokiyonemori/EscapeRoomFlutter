@@ -1,0 +1,6 @@
+id,name,image,description
+1,ConferenceRoom,assets/room1.png,Meeting room with large table and whiteboard
+2,CopyRoom,assets/room2.png,Office copy and print room with equipment
+3,StorageRoom,assets/room3.png,Storage room with boxes and shelves
+4,Kitchen,assets/room4.png,Office kitchen with coffee machine
+
